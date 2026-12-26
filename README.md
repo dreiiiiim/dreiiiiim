@@ -1,7 +1,7 @@
 <a href="https://www.linkedin.com/in/andrei-montaniel-5a2343448/">
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dreiiiiim/dreiiiiim/main/images/name-banner-mobile.svg"/>
-  <img src="https://raw.githubusercontent.com/dreiiiiim/dreiiiiim/main/images/name-banner.svg" width="100%" alt="Andrei Montaniel, full-stack developer. BS Information Systems, University of Santo Tomas. Open to internships from January 2027."/>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dreiiiiim/dreiiiiim/main/images/header-mobile.svg"/>
+  <img src="https://raw.githubusercontent.com/dreiiiiim/dreiiiiim/main/images/header.svg" width="100%" alt="Andrei Montaniel, full-stack developer. BS Information Systems, University of Santo Tomas. Open to internships from January 2027."/>
 </picture>
 </a>
 

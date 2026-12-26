@@ -10,21 +10,27 @@ I work on backend APIs, login and access control, and deployment. I'm looking fo
 
 All built with a team. Each one notes the part I worked on.
 
-**[Wash & Go](https://github.com/dreiiiiim/wash-and-go-front-back)** &nbsp;·&nbsp; [Live site](https://wash-and-go-front-back.pages.dev)<br/>
-Online booking for an auto detailing shop, with GCash deposit proofs and an admin panel. I worked on the booking flow, guest tracking links, admin panel and deployment.<br/>
-<sub>React, NestJS, Supabase</sub>
+### [Wash & Go](https://github.com/dreiiiiim/wash-and-go-front-back)
 
-**AIMRS** (capstone)<br/>
-Asset inventory and requisition system for the Cybercrime Investigation and Coordinating Center (CICC). On a team of 4, I worked on returns, incidents, repairs, role dashboards and QA.<br/>
-<sub>NestJS, Next.js, PostgreSQL, Docker</sub>
+Online booking for an auto detailing shop, with GCash deposit proofs and an admin panel. I worked on the booking flow, guest tracking links, admin panel and deployment. Built with React, NestJS and Supabase. [Visit the live site](https://wash-and-go-front-back.pages.dev)
 
-**[Blues Clues HRIS](https://github.com/dreiiiiim/blues-clues-hris-backend-frontend-mobile)**<br/>
-HR system for multiple companies, on web and mobile. I led a 4-developer group in a 16-person team and worked on login, role-based access, recruitment and timekeeping.<br/>
-<sub>NestJS, Next.js, Expo, Supabase</sub>
+<a href="https://wash-and-go-front-back.pages.dev"><img src="https://raw.githubusercontent.com/dreiiiiim/dreiiiiim/main/images/wash-and-go.webp" width="100%" alt="Wash & Go services and rates page"/></a>
 
-**[Maternix Track](https://github.com/dreiiiiim/maternix-frontend-backend)**<br/>
-Clinical skills tracker for a nursing program, delivered as paid freelance work. On a team of 5, I worked on the backend and deployment.<br/>
-<sub>NestJS, Next.js, Supabase</sub>
+### AIMRS
+
+Capstone project: an asset inventory and requisition system for the Cybercrime Investigation and Coordinating Center (CICC). On a team of 4, I worked on returns, incidents, repairs, role dashboards and QA. Built with NestJS, Next.js, PostgreSQL and Docker.
+
+### [Blues Clues HRIS](https://github.com/dreiiiiim/blues-clues-hris-backend-frontend-mobile)
+
+HR system for multiple companies, on web and mobile. I led a 4-developer group in a 16-person team and worked on login, role-based access, recruitment and timekeeping. Built with NestJS, Next.js, Expo and Supabase.
+
+<a href="https://github.com/dreiiiiim/blues-clues-hris-backend-frontend-mobile"><img src="https://raw.githubusercontent.com/dreiiiiim/dreiiiiim/main/images/hris.webp" width="100%" alt="Blues Clues HRIS staff sign-in page"/></a>
+
+### [Maternix Track](https://github.com/dreiiiiim/maternix-frontend-backend)
+
+Clinical skills tracker for a nursing program, delivered as paid freelance work. On a team of 5, I worked on the backend and deployment. Built with NestJS, Next.js and Supabase.
+
+<a href="https://github.com/dreiiiiim/maternix-frontend-backend"><img src="https://raw.githubusercontent.com/dreiiiiim/dreiiiiim/main/images/maternix.webp" width="100%" alt="Maternix Track home page"/></a>
 
 ## Skills
 

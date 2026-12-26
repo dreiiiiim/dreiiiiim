@@ -20,6 +20,8 @@ Online booking for an auto detailing shop, with GCash deposit proofs and an admi
 
 Capstone project: an asset inventory and requisition system for the Cybercrime Investigation and Coordinating Center (CICC). On a team of 4, I worked on returns, incidents, repairs, role dashboards and QA. Built with NestJS, Next.js, PostgreSQL and Docker.
 
+<img src="https://raw.githubusercontent.com/dreiiiiim/dreiiiiim/main/images/aimrs-flow.svg" width="100%" alt="AIMRS return workflow: an issued item is submitted, approved and returned, then marked available, under repair or for disposal after inspection"/>
+
 ### [Blues Clues HRIS](https://github.com/dreiiiiim/blues-clues-hris-backend-frontend-mobile)
 
 HR system for multiple companies, on web and mobile. I led a 4-developer group in a 16-person team and worked on login, role-based access, recruitment and timekeeping. Built with NestJS, Next.js, Expo and Supabase.

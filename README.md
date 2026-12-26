@@ -1,12 +1,13 @@
-# Andrei Montaniel
+<a href="https://www.linkedin.com/in/andrei-montaniel-5a2343448/">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dreiiiiim/dreiiiiim/main/images/name-banner-mobile.svg"/>
+  <img src="https://raw.githubusercontent.com/dreiiiiim/dreiiiiim/main/images/name-banner.svg" width="100%" alt="Andrei Montaniel, full-stack developer. BS Information Systems, University of Santo Tomas. Open to internships from January 2027."/>
+</picture>
+</a>
 
-**Full-stack developer looking for a 600-hour software development or QA internship from January 2027.**
+[LinkedIn](https://www.linkedin.com/in/andrei-montaniel-5a2343448/) &nbsp;·&nbsp; [Email](mailto:afdmandreimontaniel@gmail.com) &nbsp;·&nbsp; [Live project](https://wash-and-go-front-back.pages.dev)
 
-4th-year BS Information Systems, University of Santo Tomas. Based in Manila, open to hybrid.
-
-TypeScript, NestJS, Next.js, React, PostgreSQL, Docker
-
-[LinkedIn](https://www.linkedin.com/in/andrei-montaniel-5a2343448/) &nbsp;·&nbsp; [Email](mailto:afdmandreimontaniel@gmail.com)
+**Looking for a 600-hour software development or QA internship**, in Metro Manila or hybrid. I work with TypeScript, NestJS, Next.js, React, PostgreSQL and Docker.
 
 ## Team projects
 

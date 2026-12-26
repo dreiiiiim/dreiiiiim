@@ -17,6 +17,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| **AIMRS** (capstone) | Asset inventory and requisition system for the Cybercrime Investigation and Coordinating Center (CICC), built around ITIL 4 asset management. One of four developers; I worked on the returns, incident and repair workflows, role dashboards and QA. | NestJS · Next.js · PostgreSQL · Docker · Jest |
 | **[Blues Clues HRIS](https://github.com/dreiiiiim/blues-clues-hris-backend-frontend-mobile)** | Multi-tenant HR system (web, mobile, super admin portal). I led a 4-developer chapter in a 16-person agile team and built JWT auth + role-based access across ~300 endpoints. | NestJS · Next.js · Expo · Supabase · GitHub Actions |
 | **[Wash & Go Booking System](https://github.com/dreiiiiim/wash-and-go-front-back)** · [live ↗](https://wash-and-go-front-back.pages.dev) | Online booking for a real auto detailing shop: capacity-aware time slots, GCash deposit proofs, admin panel. Live in production. | React · NestJS · Supabase · Cloudflare Pages · Railway |
 | **[Maternix Track](https://github.com/dreiiiiim/maternix-frontend-backend)** | Paid freelance project, team of 5: clinical skills tracker where nursing instructors assign and grade procedures. I was a backend developer and handled deployment. | NestJS · Next.js · Supabase (RLS) · Cloudflare Workers |
